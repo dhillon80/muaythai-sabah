@@ -2,19 +2,19 @@ import Link from 'next/link';
 
 // SEO & Facebook Open Graph Meta Tags
 export const metadata = {
-  title: 'Sabah Muaythai Events | D1 Championship & SMC MMXXVI',
-  description: 'Fighter submissions are now open for D1 Championship Tawau (5 Dec 2026) and athlete registrations for Sabah Muaythai Championship MMXXVI (20-24 Jan 2027 at 1 Borneo Hypermall).',
+  title: 'Sabah Muaythai Events | SMC MMXXVI & 2026/2027 Calendar',
+  description: 'Sabah Muaythai Championship MMXXVI (20-24 Jan 2027 at 1 Borneo Hypermall) registration is officially closed. View the full 2026/2027 event archive.',
   openGraph: {
-    title: 'D1 Championship & Sabah Muaythai Championship MMXXVI',
-    description: 'Step into the ring! Submissions open for D1 Championship Tawau and athlete registrations open for Sabah Muaythai Championship MMXXVI.',
-    url: 'https://yourwebsite.com/events', // Update this with your actual domain
+    title: 'Sabah Muaythai Events | SMC MMXXVI',
+    description: 'Registration is closed for Sabah Muaythai Championship MMXXVI (20-24 Jan 2027 at 1 Borneo Hypermall). View concluded 2026 events.',
+    url: 'https://www.muaythaisbh.my/events',
     siteName: 'Sabah Muaythai',
     images: [
       {
-        url: '/d1championship.png',
+        url: '/SMC.png',
         width: 1080,
         height: 1080,
-        alt: 'D1 Championship Tawau',
+        alt: 'Sabah Muaythai Championship MMXXVI',
       },
     ],
     locale: 'en_MY',
@@ -22,9 +22,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'D1 Championship & Sabah Muaythai Championship MMXXVI',
-    description: 'Fighter profile submissions and tournament registrations are now officially open.',
-    images: ['/d1championship.png'],
+    title: 'Sabah Muaythai Events | SMC MMXXVI',
+    description: 'Registration is closed for Sabah Muaythai Championship MMXXVI (20-24 Jan 2027).',
+    images: ['/SMC.png'],
   },
 };
 
@@ -37,95 +37,44 @@ export default function EventPage() {
         {/* --- HEADER SECTION --- */}
         <div className="text-center mb-12 md:mb-16 pt-24 md:pt-32">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white uppercase italic tracking-tighter mb-4 leading-none">
-            Upcoming Events <span className="text-yellow-500">2026 / 2027</span>
+            Events <span className="text-yellow-500">2026 / 2027</span>
           </h1>
           <p className="text-gray-400 text-xs md:text-sm font-bold uppercase tracking-[0.2em] md:tracking-[0.3em]">
-            Mark your calendars for an exciting season of Muaythai!
+            Official Sabah Muaythai Event Calendar & Archive
           </p>
         </div>
 
         {/* =========================================================================
-            MAJOR HIGHLIGHT 1 (TOP): D1 CHAMPIONSHIP (PROFESSIONAL FIGHT EVENT)
+            MAJOR HIGHLIGHT: SABAH MUAYTHAI CHAMPIONSHIP MMXXVI (REGISTRATION CLOSED)
            ========================================================================= */}
-        <div className="relative overflow-hidden rounded-[2rem] md:rounded-[3rem] p-[2px] transition-all duration-300 bg-gradient-to-r from-red-600 via-amber-500 to-red-600 shadow-[0_0_40px_rgba(220,38,38,0.35)] hover:shadow-[0_0_60px_rgba(220,38,38,0.55)] group mt-4 mb-8">
+        <div className="relative overflow-hidden rounded-[2rem] md:rounded-[3rem] p-[2px] transition-all duration-300 bg-gradient-to-r from-zinc-700 via-zinc-600 to-zinc-700 shadow-[0_0_30px_rgba(0,0,0,0.6)] group mt-4 mb-12">
           <div className="bg-[#0a0a0c] h-full rounded-[30px] md:rounded-[46px] p-6 sm:p-8 md:p-12 flex flex-col lg:flex-row items-center gap-8 md:gap-12 relative z-10">
             
             {/* Poster */}
             <div className="w-full lg:w-5/12 flex-shrink-0 flex items-center justify-center">
-              <div className="relative rounded-2xl md:rounded-3xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.6)] border border-red-500/30 transition-all duration-500 max-w-[300px] md:max-w-full group-hover:scale-[1.02]">
-                <img 
-                  src="/d1championship.png" 
-                  alt="D1 Championship Tawau" 
-                  className="w-full h-auto object-cover" 
-                />
-              </div>
-            </div>
-
-            {/* Details & Actions */}
-            <div className="flex-grow text-center lg:text-left flex flex-col justify-center h-full w-full">
-              <span className="inline-flex items-center gap-2 bg-red-500/10 border border-red-500/50 text-red-400 text-[9px] md:text-[10px] font-black uppercase tracking-widest px-4 py-2 rounded-full mb-6 w-max mx-auto lg:mx-0 shadow-[0_0_15px_rgba(239,68,68,0.25)] animate-pulse">
-                ⚡ PROFESSIONAL FIGHT EVENT
-              </span>
-              
-              <h3 className="text-3xl md:text-5xl lg:text-6xl font-black text-white uppercase italic tracking-tighter leading-tight mb-3">
-                D1 Championship <br className="hidden md:block"/>
-                <span className="text-red-500 text-2xl md:text-4xl lg:text-5xl">Tawau Showcase</span>
-              </h3>
-
-              <p className="text-zinc-400 text-xs md:text-sm font-semibold uppercase tracking-wider mb-6">
-                Send in your fighter profile • Submission closes 10 November 2026
-              </p>
-              
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 md:gap-6 mb-8 w-full">
-                <div className="flex items-center justify-center gap-3 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-6 rounded-xl w-full sm:w-auto">
-                  <span className="text-red-500 text-lg">📅</span> 5th December 2026 (Tentative)
-                </div>
-                <div className="flex items-center justify-center gap-3 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-6 rounded-xl w-full sm:w-auto">
-                  <span className="text-red-500 text-lg">📍</span> Tawau, Sabah
-                </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start w-full">
-                <a 
-                  href="https://forms.gle/pnStbfEyGt3XRNFQ7" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="bg-gradient-to-r from-red-600 to-amber-600 hover:from-white hover:to-white hover:text-zinc-900 text-white px-8 py-4 rounded-2xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:-translate-y-1 text-center"
-                >
-                  Submit Fighter Profile
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* =========================================================================
-            MAJOR HIGHLIGHT 2 (SECOND TOP): SABAH MUAYTHAI CHAMPIONSHIP MMXXVI
-           ========================================================================= */}
-        <div className="relative overflow-hidden rounded-[2rem] md:rounded-[3rem] p-[2px] transition-all duration-300 bg-gradient-to-r from-yellow-500 via-orange-500 to-yellow-500 shadow-[0_0_40px_rgba(234,179,8,0.3)] hover:shadow-[0_0_60px_rgba(234,179,8,0.5)] group mb-12">
-          <div className="bg-[#0a0a0c] h-full rounded-[30px] md:rounded-[46px] p-6 sm:p-8 md:p-12 flex flex-col lg:flex-row items-center gap-8 md:gap-12 relative z-10">
-            
-            {/* Poster */}
-            <div className="w-full lg:w-5/12 flex-shrink-0 flex items-center justify-center">
-              <div className="relative rounded-2xl md:rounded-3xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.5)] border border-yellow-500/30 transition-all duration-500 max-w-[300px] md:max-w-full group-hover:scale-[1.02]">
+              <div className="relative rounded-2xl md:rounded-3xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.5)] border border-zinc-700 transition-all duration-500 max-w-[300px] md:max-w-full">
                 <img 
                   src="/SMC.png" 
-                  alt="Sabah Muaythai Championship MMXXVI" 
-                  className="w-full h-auto object-cover" 
+                  alt="Sabah Muaythai Championship MMXXVI - Registration Closed" 
+                  className="w-full h-auto object-cover grayscale opacity-60" 
                 />
+                <div className="absolute inset-0 flex items-center justify-center p-4">
+                  <span className="bg-black/85 border-2 border-red-500 text-red-400 px-5 py-2.5 rounded-xl text-xs md:text-sm font-black uppercase tracking-widest shadow-2xl">
+                    Registration Closed
+                  </span>
+                </div>
               </div>
             </div>
 
             {/* Details & Actions */}
             <div className="flex-grow text-center lg:text-left flex flex-col justify-center h-full w-full">
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-6">
-                <span className="inline-flex items-center gap-2 bg-yellow-500/10 border border-yellow-500/50 text-yellow-500 text-[9px] md:text-[10px] font-black uppercase tracking-widest px-4 py-2 rounded-full shadow-[0_0_15px_rgba(234,179,8,0.2)]">
+                <span className="inline-flex items-center gap-2 bg-yellow-500/10 border border-yellow-500/40 text-yellow-500 text-[9px] md:text-[10px] font-black uppercase tracking-widest px-4 py-2 rounded-full">
                   🏆 UPCOMING MAJOR CHAMPIONSHIP
                 </span>
 
-                {/* Blinking Urgent Closing Date Tag */}
-                <span className="inline-flex items-center gap-2 bg-red-600/20 border-2 border-red-500 text-red-400 text-[10px] md:text-xs font-black uppercase tracking-widest px-4 py-2 rounded-full shadow-[0_0_25px_rgba(239,68,68,0.6)] animate-pulse">
-                  ⚠️ REGISTRATION CLOSED: 15 DECEMBER 2026
+                <span className="inline-flex items-center gap-2 bg-red-600/20 border-2 border-red-500 text-red-400 text-[10px] md:text-xs font-black uppercase tracking-widest px-4 py-2 rounded-full shadow-[0_0_20px_rgba(239,68,68,0.3)]">
+                  🔒 REGISTRATION CLOSED
                 </span>
               </div>
               
@@ -135,7 +84,7 @@ export default function EventPage() {
               </h3>
 
               <p className="text-zinc-400 text-xs md:text-sm font-semibold uppercase tracking-wider mb-6">
-                Participation open to whole Malaysia • Full categories open
+                Athlete registration officially closed on 15 December 2026. Thank you to all registered gyms and contingents!
               </p>
               
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 md:gap-6 mb-8 w-full">
@@ -148,14 +97,12 @@ export default function EventPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start w-full">
-                <a 
-                  href="https://forms.gle/6EzdLYuJ42bbNmsp8" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="bg-gradient-to-r from-yellow-500 to-amber-600 hover:from-white hover:to-white hover:text-yellow-600 text-white px-8 py-4 rounded-2xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:-translate-y-1 text-center"
+                <button
+                  disabled
+                  className="bg-zinc-800 border border-red-500/40 text-red-400 px-8 py-4 rounded-2xl text-[10px] md:text-xs font-black uppercase tracking-widest cursor-not-allowed text-center"
                 >
-                  Register Athletes Now
-                </a>
+                  Registration Closed
+                </button>
               </div>
             </div>
           </div>
@@ -166,55 +113,15 @@ export default function EventPage() {
            ========================================================================= */}
         <div className="space-y-6 md:space-y-8">
 
-          {/* APR - Young Guns U17 (Concluded) */}
+          {/* DEC - D1 Championship Tawau Showcase (Concluded) */}
           <EventCard 
-            month="APR" 
+            month="DEC" 
             year="2026"
-            title="Sabah Muaythai Expo - The Young Guns U17"
-            subtitle="9 - 12 April 2026"
-            venue="1 Borneo Hypermall"
+            title="D1 Championship - Tawau Showcase"
+            subtitle="5 December 2026 • Professional Fight Event"
+            venue="Tawau, Sabah"
             status="CONCLUDED" 
-            image="/smeu17.png"
-          />
-
-          {/* MAY - Ladies Fight (Concluded) */}
-          <EventCard 
-            month="MAY" 
-            year="2026"
-            title="Sabah Muaythai Expo - Ladies Fight"
-            subtitle="Malaysia Book of Records Attempt"
-            venue="Palm Square, Center Point Sabah"
-            status="CONCLUDED" 
-            image="/ladies.jpeg"
-          />
-
-          {/* JUN - IFMA World Championship (Concluded) */}
-          <EventCard 
-            month="JUN" 
-            year="2026"
-            title="IFMA World Interschool & World Championship 2026"
-            subtitle="16 - 26 June 2026"
-            venue="Kuala Lumpur"
-            status="CONCLUDED" 
-            images={['/ifma2.jpg', '/ifma1.jpg']}
-          />
-
-          {/* JUL - Kejohanan Muaythai Kebangsaan (Concluded) */}
-          <EventCard 
-            month="JUL" 
-            year="2026"
-            title="Kejohanan Muaythai Kebangsaan 2026"
-            venue="Kuala Lumpur"
-            status="CONCLUDED" 
-          />
-
-          {/* AUG - SUKMA Selangor (Concluded) */}
-          <EventCard 
-            month="AUG" 
-            year="2026"
-            title="Sukan Malaysia (SUKMA) Selangor"
-            venue="Selangor"
-            status="CONCLUDED" 
+            image="/d1championship.png"
           />
 
           {/* OCT - Sabah Muaythai Expo V2 (Concluded) */}
@@ -228,56 +135,57 @@ export default function EventPage() {
             image="/smerookie.png"
           />
 
-        </div>
+          {/* AUG - SUKMA Selangor (Concluded) */}
+          <EventCard 
+            month="AUG" 
+            year="2026"
+            title="Sukan Malaysia (SUKMA) Selangor"
+            venue="Selangor"
+            status="CONCLUDED" 
+          />
 
-        {/* =========================================================================
-            REGISTRATION CTA SECTION
-           ========================================================================= */}
-        <div className="mt-20 md:mt-32 border-t border-white/5 pt-16 md:pt-20">
-          <div className="text-center mb-10 md:mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-white uppercase italic tracking-tighter mb-4">
-              Step Into The <span className="text-yellow-500">Ring</span>
-            </h2>
-            <p className="text-gray-400 text-[10px] md:text-xs font-bold uppercase tracking-widest">
-              Registrations & Fighter Submissions Are Now Open
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-            
-            {/* D1 Championship Fighter Profile Submission Link */}
-            <a 
-              href="https://forms.gle/pnStbfEyGt3XRNFQ7" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="bg-zinc-900/40 border border-white/5 p-6 md:p-8 rounded-[2rem] flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4 md:gap-6 hover:bg-zinc-900/80 hover:border-red-500/30 transition-all group cursor-pointer"
-            >
-              <div className="bg-red-500/10 p-4 rounded-2xl text-red-500 text-2xl md:text-3xl border border-red-500/20 group-hover:scale-110 transition-transform">★</div>
-              <div>
-                <h3 className="text-xl md:text-2xl font-black text-white uppercase italic tracking-tight mb-2 group-hover:text-red-400 transition-colors">Submit Fighter Profile: D1 Championship</h3>
-                <p className="text-gray-400 text-[10px] md:text-xs font-bold uppercase tracking-widest">Professional Fight Circuit • Closes 10 Nov 2026</p>
-              </div>
-            </a>
+          {/* JUL - Kejohanan Muaythai Kebangsaan (Concluded) */}
+          <EventCard 
+            month="JUL" 
+            year="2026"
+            title="Kejohanan Muaythai Kebangsaan 2026"
+            venue="Kuala Lumpur"
+            status="CONCLUDED" 
+          />
 
-            {/* Sabah Muaythai Championship MMXXVI Registration Link */}
-            <a 
-              href="https://forms.gle/6EzdLYuJ42bbNmsp8" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="bg-zinc-900/40 border border-white/5 p-6 md:p-8 rounded-[2rem] flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4 md:gap-6 hover:bg-zinc-900/80 hover:border-yellow-500/30 transition-all group cursor-pointer"
-            >
-              <div className="bg-yellow-500/10 p-4 rounded-2xl text-yellow-500 text-2xl md:text-3xl border border-yellow-500/20 group-hover:scale-110 transition-transform">★</div>
-              <div>
-                <h3 className="text-xl md:text-2xl font-black text-white uppercase italic tracking-tight mb-2 group-hover:text-yellow-400 transition-colors">Register Athletes: SMC MMXXVI</h3>
-                <p className="text-gray-400 text-[10px] md:text-xs font-bold uppercase tracking-widest">Full Categories Open • Closing 15 Dec 2026</p>
-              </div>
-            </a>
+          {/* JUN - IFMA World Championship (Concluded) */}
+          <EventCard 
+            month="JUN" 
+            year="2026"
+            title="IFMA World Interschool & World Championship 2026"
+            subtitle="16 - 26 June 2026"
+            venue="Kuala Lumpur"
+            status="CONCLUDED" 
+            images={['/ifma2.jpg', '/ifma1.jpg']}
+          />
 
-          </div>
-          
-          <p className="text-center text-gray-500 mt-10 md:mt-12 text-[10px] md:text-xs font-bold uppercase tracking-[0.3em] italic">
-            Slots are strictly limited. Secure your spot today.
-          </p>
+          {/* MAY - Ladies Fight (Concluded) */}
+          <EventCard 
+            month="MAY" 
+            year="2026"
+            title="Sabah Muaythai Expo - Ladies Fight"
+            subtitle="Malaysia Book of Records Attempt"
+            venue="Palm Square, Center Point Sabah"
+            status="CONCLUDED" 
+            image="/ladies.jpeg"
+          />
+
+          {/* APR - Young Guns U17 (Concluded) */}
+          <EventCard 
+            month="APR" 
+            year="2026"
+            title="Sabah Muaythai Expo - The Young Guns U17"
+            subtitle="9 - 12 April 2026"
+            venue="1 Borneo Hypermall"
+            status="CONCLUDED" 
+            image="/smeu17.png"
+          />
+
         </div>
 
         {/* Back Button */}

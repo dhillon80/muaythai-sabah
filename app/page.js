@@ -81,22 +81,32 @@ export default function Home() {
       
       {/* --- META TAGS FOR LINK PREVIEW (FACEBOOK, WHATSAPP, ETC) --- */}
       <Head>
-        <title>Muaythai Sabah | SMC MMXXVI & D1 Championship</title>
-        <meta name="description" content="Athlete registrations open for Sabah Muaythai Championship MMXXVI (20-24 Jan 2027 at 1 Borneo Hypermall) and fighter profile submissions for D1 Championship Tawau." />
+        <title>Persatuan Muaythai Negeri Sabah | Official Portal</title>
+        <meta name="description" content="Official digital portal of Persatuan Muaythai Negeri Sabah (PMNS). Athlete rosters, tournament updates, gym registry, and championships." />
+        <link rel="canonical" href="https://muaythaisbh.my/" />
         
         {/* Open Graph (Facebook, WhatsApp, LinkedIn) */}
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Muaythai Sabah | SMC MMXXVI & D1 Championship" />
-        <meta property="og:description" content="Step into the ring! Athlete registrations open for Sabah Muaythai Championship MMXXVI and profile submissions open for D1 Championship Tawau." />
-        <meta property="og:image" content="https://muaythaisbh.my/d1championship.png" />
-        <meta property="og:image:width" content="1080" />
-        <meta property="og:image:height" content="1080" />
+        <meta property="og:url" content="https://muaythaisbh.my/" />
+        <meta property="og:site_name" content="Persatuan Muaythai Negeri Sabah" />
+        <meta property="og:title" content="Persatuan Muaythai Negeri Sabah | Official Portal" />
+        <meta property="og:description" content="Official digital portal of Persatuan Muaythai Negeri Sabah (PMNS). Athlete rosters, tournament updates, gym registry, and state championship registration." />
+        <meta property="og:image" content="https://muaythaisbh.my/pmnslogo.png" />
+        <meta property="og:image:secure_url" content="https://muaythaisbh.my/pmnslogo.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="512" />
+        <meta property="og:image:height" content="512" />
+        <meta property="og:image:alt" content="Persatuan Muaythai Negeri Sabah Official Crest" />
 
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Muaythai Sabah | SMC MMXXVI & D1 Championship" />
-        <meta name="twitter:description" content="Athlete registrations open for Sabah Muaythai Championship MMXXVI and fighter submissions open for D1 Championship Tawau." />
-        <meta name="twitter:image" content="https://muaythaisbh.my/d1championship.png" />
+        {/* Facebook Platform Identifiers */}
+        <meta property="fb:pages" content="muaythaisabah" />
+        <meta property="fb:app_id" content="966242223397117" />
+
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Persatuan Muaythai Negeri Sabah | Official Portal" />
+        <meta name="twitter:description" content="Official digital portal of Persatuan Muaythai Negeri Sabah (PMNS). Athlete rosters, tournament updates, gym registry, and state championship registration." />
+        <meta name="twitter:image" content="https://muaythaisbh.my/pmnslogo.png" />
       </Head>
 
       {/* --- 🔒 ADMIN NAV ONLY --- */}
@@ -144,7 +154,7 @@ export default function Home() {
               alt="Malaysia Book of Records" 
               className="h-20 md:h-24 object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.15)] hover:scale-105 transition-transform" 
             />
-            <div className="h-16 md:h-20 w-[1px] bg-white/20"></div> {/* Divider */}
+            <div className="h-16 md:h-20 w-[1px] bg-white/20"></div>
             <img 
               src="/klinchlogo.png" 
               alt="Klinch Fightwear" 
@@ -160,24 +170,95 @@ export default function Home() {
         <div className="max-w-[1400px] mx-auto space-y-12">
           
           {/* =========================================================================
-              FEATURED 1 (TOP): SABAH MUAYTHAI CHAMPIONSHIP MMXXVI
+              FEATURED 1 (TOP): KURSUS PENGADIL & JURI SUKAN MUAYTHAI
              ========================================================================= */}
-          <div className="relative p-[2px] rounded-[2rem] sm:rounded-[3.2rem] bg-gradient-to-r from-yellow-500 via-orange-500 to-yellow-600 shadow-[0_0_40px_rgba(234,179,8,0.3)] hover:shadow-[0_0_60px_rgba(234,179,8,0.5)] transition-shadow duration-500 mx-auto max-w-7xl group">
+          <div className="relative p-[2px] rounded-[2rem] sm:rounded-[3.2rem] bg-gradient-to-r from-green-500 via-emerald-500 to-green-600 shadow-[0_0_40px_rgba(34,197,94,0.3)] hover:shadow-[0_0_60px_rgba(34,197,94,0.5)] transition-shadow duration-500 mx-auto max-w-7xl group">
             <div className="bg-[#0a0a0c] rounded-[1.8rem] sm:rounded-[3rem] p-6 sm:p-10 md:p-14 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-16 shadow-inner relative overflow-hidden">
               
               {/* Glow Accent */}
-              <div className="absolute top-0 right-0 w-96 h-96 bg-yellow-500/15 rounded-full blur-[100px] pointer-events-none"></div>
+              <div className="absolute top-0 right-0 w-96 h-96 bg-green-500/15 rounded-full blur-[100px] pointer-events-none"></div>
 
               {/* Text & Details Left Side */}
               <div className="flex-1 text-center lg:text-left flex flex-col items-center lg:items-start gap-4 sm:gap-6 relative z-10 w-full">
                 <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-3">
-                  <span className="inline-block bg-yellow-500 text-black text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest italic shadow-xl">
+                  <span className="inline-block bg-green-500/15 border border-green-500/50 text-green-400 text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest italic shadow-xl animate-pulse">
+                    📢 PENDAFTARAN DIBUKA • SMC MMXXVII
+                  </span>
+                  <span className="inline-block bg-zinc-900 border border-green-500/40 text-green-300 text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest">
+                    💰 YURAN: RM250.00
+                  </span>
+                </div>
+                
+                <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase italic tracking-tighter leading-tight text-white">
+                  Kursus Pengadil & Juri <br className="hidden lg:block"/>
+                  <span className="text-green-500">Sukan Muaythai</span>
+                </h2>
+
+                <p className="text-gray-300 text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider leading-relaxed max-w-xl">
+                  Persediaan pegawai teknikal bagi temasya Sukan Sabah (SAGA). Dianjurkan oleh Sabah Muaythai Council.
+                </p>
+
+                {/* Date & Location Badges */}
+                <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 w-full">
+                  <div className="flex items-center justify-center gap-2 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-5 rounded-xl w-full sm:w-auto">
+                    <span className="text-green-500 text-base">📅</span> 20 - 24 Januari 2027
+                  </div>
+                  <div className="flex items-center justify-center gap-2 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-5 rounded-xl w-full sm:w-auto">
+                    <span className="text-green-500 text-base">📍</span> 1 Borneo Hypermall, KK Sabah
+                  </div>
+                </div>
+
+                <div className="mt-2 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                  <a 
+                    href="https://forms.gle/TY7KeuePtQhVDoRZ9" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="inline-block bg-green-600 hover:bg-white hover:text-black text-white px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:-translate-y-1 text-center"
+                  >
+                    Daftar Sekarang →
+                  </a>
+                  <Link 
+                    href="/courses" 
+                    className="inline-block bg-zinc-900 border border-white/10 text-white px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all hover:bg-white/10 text-center"
+                  >
+                    Syarat & Info Kursus
+                  </Link>
+                </div>
+              </div>
+
+              {/* Poster Right Side */}
+              <div className="w-full lg:w-auto flex justify-center relative z-10 lg:max-w-md flex-shrink-0">
+                <div className="overflow-hidden rounded-[2rem] border-2 border-green-500/30 shadow-[0_0_30px_rgba(34,197,94,0.25)] bg-black flex items-center justify-center max-w-[280px] sm:max-w-[340px] md:max-w-full group-hover:scale-105 transition-transform duration-700">
+                  <img 
+                    src="/pengadil.png" 
+                    alt="Kursus Pengadil dan Juri Sukan Muaythai" 
+                    className="w-full h-auto object-cover" 
+                  />
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          {/* =========================================================================
+              FEATURED 2 (BELOW): SABAH MUAYTHAI CHAMPIONSHIP MMXXVI (REGISTRATION CLOSED)
+             ========================================================================= */}
+          <div className="relative p-[2px] rounded-[2rem] sm:rounded-[3.2rem] bg-gradient-to-r from-zinc-700 via-zinc-600 to-zinc-700 shadow-[0_0_30px_rgba(0,0,0,0.6)] transition-shadow duration-500 mx-auto max-w-7xl group opacity-95">
+            <div className="bg-[#0a0a0c] rounded-[1.8rem] sm:rounded-[3rem] p-6 sm:p-10 md:p-14 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-16 shadow-inner relative overflow-hidden">
+              
+              {/* Glow Accent */}
+              <div className="absolute top-0 right-0 w-96 h-96 bg-red-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+              {/* Text & Details Left Side */}
+              <div className="flex-1 text-center lg:text-left flex flex-col items-center lg:items-start gap-4 sm:gap-6 relative z-10 w-full">
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-3">
+                  <span className="inline-block bg-yellow-500/20 border border-yellow-500/40 text-yellow-400 text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest italic shadow-xl">
                     🏆 STATE CHAMPIONSHIP
                   </span>
                   
-                  {/* Blinking Urgent Closing Date Tag */}
-                  <span className="inline-block bg-red-600/20 border-2 border-red-500 text-red-400 text-[9px] md:text-[11px] font-black px-4 py-1 rounded-full uppercase tracking-widest shadow-[0_0_20px_rgba(239,68,68,0.5)] animate-pulse">
-                    ⚠️ REGISTRATION CLOSED: 15 DECEMBER 2026
+                  {/* Closed Badge */}
+                  <span className="inline-block bg-red-600/20 border-2 border-red-500 text-red-400 text-[9px] md:text-[11px] font-black px-4 py-1 rounded-full uppercase tracking-widest shadow-[0_0_20px_rgba(239,68,68,0.3)]">
+                    🔒 REGISTRATION CLOSED
                   </span>
                 </div>
 
@@ -186,8 +267,8 @@ export default function Home() {
                   <span className="text-yellow-500">Championship MMXXVI</span>
                 </h2>
 
-                <p className="text-gray-300 text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider leading-relaxed max-w-xl">
-                  Full categories open. Athlete registration is officially open to gym clubs and contingents across the whole of Malaysia!
+                <p className="text-gray-400 text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider leading-relaxed max-w-xl">
+                  Athlete registration is officially closed as of 15 December 2026. Thank you to all registered gyms and contingents!
                 </p>
 
                 {/* Date & Location Badges */}
@@ -201,14 +282,12 @@ export default function Home() {
                 </div>
 
                 <div className="mt-2 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-                  <a 
-                    href="https://forms.gle/6EzdLYuJ42bbNmsp8" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    className="inline-block bg-yellow-500 text-black px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all hover:bg-white hover:text-black shadow-[0_0_20px_rgba(234,179,8,0.4)] hover:-translate-y-1 text-center"
+                  <button 
+                    disabled
+                    className="inline-block bg-zinc-800 border border-red-500/40 text-red-400 px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest cursor-not-allowed text-center"
                   >
-                    Register Athletes Now →
-                  </a>
+                    Registration Closed
+                  </button>
                   <Link 
                     href="/events" 
                     className="inline-block bg-zinc-900 border border-white/10 text-white px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all hover:bg-white/10 text-center"
@@ -220,76 +299,17 @@ export default function Home() {
 
               {/* Poster Right Side */}
               <div className="w-full lg:w-auto flex justify-center relative z-10 lg:max-w-md flex-shrink-0">
-                <div className="overflow-hidden rounded-[2rem] border-2 border-yellow-500/30 shadow-[0_0_30px_rgba(234,179,8,0.2)] bg-black flex items-center justify-center max-w-[280px] sm:max-w-[340px] md:max-w-full group-hover:scale-105 transition-transform duration-700">
+                <div className="relative overflow-hidden rounded-[2rem] border-2 border-zinc-700 shadow-[0_0_30px_rgba(0,0,0,0.4)] bg-black flex items-center justify-center max-w-[280px] sm:max-w-[340px] md:max-w-full">
                   <img 
                     src="/SMC.png" 
-                    alt="Sabah Muaythai Championship MMXXVI" 
-                    className="w-full h-auto object-cover" 
+                    alt="Sabah Muaythai Championship MMXXVI - Registration Closed" 
+                    className="w-full h-auto object-cover grayscale opacity-60" 
                   />
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          {/* =========================================================================
-              FEATURED 2 (BELOW SMC): D1 CHAMPIONSHIP (PROFESSIONAL FIGHT EVENT)
-             ========================================================================= */}
-          <div className="relative p-[2px] rounded-[2rem] sm:rounded-[3.2rem] bg-gradient-to-r from-red-600 via-amber-500 to-red-600 shadow-[0_0_40px_rgba(220,38,38,0.35)] hover:shadow-[0_0_60px_rgba(220,38,38,0.55)] transition-shadow duration-500 mx-auto max-w-7xl group">
-            <div className="bg-[#0a0a0c] rounded-[1.8rem] sm:rounded-[3rem] p-6 sm:p-10 md:p-14 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-16 shadow-inner relative overflow-hidden">
-              
-              {/* Glow Accent */}
-              <div className="absolute top-0 right-0 w-96 h-96 bg-red-600/15 rounded-full blur-[100px] pointer-events-none"></div>
-
-              {/* Text & Details Left Side */}
-              <div className="flex-1 text-center lg:text-left flex flex-col items-center lg:items-start gap-4 sm:gap-6 relative z-10 w-full">
-                <span className="inline-block bg-red-500/10 border border-red-500/50 text-red-400 text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest italic shadow-xl animate-pulse">
-                  ⚡ PROFESSIONAL FIGHT EVENT
-                </span>
-                
-                <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase italic tracking-tighter leading-tight text-white">
-                  D1 Championship <br className="hidden lg:block"/>
-                  <span className="text-red-500 text-2xl sm:text-4xl md:text-5xl lg:text-6xl">Tawau Showcase</span>
-                </h2>
-
-                <p className="text-gray-300 text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider leading-relaxed max-w-xl">
-                  Step into the professional circuit. Submission is now open for matchmaker review and matchmaking selection.
-                </p>
-
-                {/* Date & Location Badges */}
-                <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 w-full">
-                  <div className="flex items-center justify-center gap-2 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-5 rounded-xl w-full sm:w-auto">
-                    <span className="text-red-500 text-base">📅</span> 5th December 2026 (Tentative)
+                  <div className="absolute inset-0 flex items-center justify-center p-4">
+                    <span className="bg-black/85 border-2 border-red-500 text-red-400 px-6 py-2.5 rounded-xl text-xs md:text-sm font-black uppercase tracking-widest shadow-2xl">
+                      Registration Closed
+                    </span>
                   </div>
-                  <div className="flex items-center justify-center gap-2 text-zinc-300 text-[10px] md:text-xs font-black uppercase tracking-widest bg-zinc-900/80 border border-white/10 py-3 px-5 rounded-xl w-full sm:w-auto">
-                    <span className="text-red-500 text-base">📍</span> Tawau, Sabah
-                  </div>
-                </div>
-
-                <div className="bg-red-950/40 border border-red-500/30 text-red-300 text-[10px] md:text-xs font-black uppercase tracking-widest px-4 py-2.5 rounded-xl text-center lg:text-left w-full sm:w-auto">
-                  ⚠️ Profile Submissions Close: 10 November 2026
-                </div>
-
-                <div className="mt-2 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-                  <a 
-                    href="https://forms.gle/pnStbfEyGt3XRNFQ7" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    className="inline-block bg-gradient-to-r from-red-600 to-amber-600 hover:from-white hover:to-white hover:text-zinc-950 text-white px-8 py-4 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:-translate-y-1 text-center"
-                  >
-                    Submit Fighter Profile →
-                  </a>
-                </div>
-              </div>
-
-              {/* Poster Right Side */}
-              <div className="w-full lg:w-auto flex justify-center relative z-10 lg:max-w-md flex-shrink-0">
-                <div className="overflow-hidden rounded-[2rem] border-2 border-red-500/30 shadow-[0_0_30px_rgba(220,38,38,0.3)] bg-black flex items-center justify-center max-w-[280px] sm:max-w-[340px] md:max-w-full group-hover:scale-105 transition-transform duration-700">
-                  <img 
-                    src="/d1championship.png" 
-                    alt="D1 Championship Tawau" 
-                    className="w-full h-auto object-cover" 
-                  />
                 </div>
               </div>
 
